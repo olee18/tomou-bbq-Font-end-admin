@@ -1,0 +1,9 @@
+::-webkit-scrollbar {
+    display: none;
+}
+
+.test_class{
+    color: red;
+    font-size: 40px;
+    text-transform: uppercase;
+}
